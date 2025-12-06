@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>
+            Stop watch in Js
+        </title>
+    </head>
+    <body>
+        <h2>Stopwatch in Js</h2>
+        <div class="wrapper">
+            <p><span id="seconds">00</span></p>
+            <p><span id="milliseconds">00</span></p>
+            <button id="button-stop">Stop</button>
+            <button id="button-reset">Reset</button>
+            <button id="button-start">Start</button>
+        </div>
+        <script>
+            window.onload=Function()
+            var milliseconds="00";
+            var appendmiliseconds= document.getElementById("appendmiliseconds");
+            var appendseconds= document.getElementById("appendseconds");
+            var seconds="00";
+            var interval ;
+            var ButtonStop=document.getElementById("ButtonStop");
+            var ButtonReset=document.getElementById("ButtonReset");
+            var ButtonStart=document.getElementById("ButtonStart");
+            ButtonStart.onclick(){
+                clearInterval("interval");
+                interval=setInterval(StartTimer, 10);
+                
+            }
+            ButtonStop.onclick(){
+                clearInterval("interval");
+            }
+            ButtonReset.onclick(){
+                clearinterval("interval");
+               milliseconds="00"
+               seconds="00"
+               appendmiliseconds.innerHTML("miliseconds");
+               appendseconds.innerHTML("seconds");
+            }
+            function StartTimer(){
+                 miliseconds++;
+            }
+            if(miliseconds<=9)
+        </script>
+    </body>
+</html>
